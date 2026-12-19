@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="666.05 -19.39 391.36 391.36" width="391.36" height="391.36">
+  <title>Osmoq</title>
+  <g id="symbol-q">
+    <path id="handle" fill="#d93a2b" fill-rule="evenodd" d="M944.19 215L1000.91 271.72A30.94 30.94 0 0 1 957.16 315.47L900.44 258.75A30.94 30.94 0 0 1 944.19 215Z"/>
+    <path id="lens" fill="#ffffff" fill-rule="evenodd" d="M758.35 154.38A81.47 81.47 0 1 1 921.28 154.38A81.47 81.47 0 1 1 758.35 154.38Z"/>
+    <path id="ring" fill="#32309a" fill-rule="evenodd" d="M713.49 154.38A126.33 126.33 0 1 1 966.14 154.38A126.33 126.33 0 1 1 713.49 154.38ZM759.89 154.38A79.92 79.92 0 1 0 919.74 154.38A79.92 79.92 0 1 0 759.89 154.38Z"/>
+    <path id="eye-left" fill="#32309a" fill-rule="evenodd" d="M788.25 149.22A20.63 20.63 0 1 1 829.5 149.22A20.63 20.63 0 1 1 788.25 149.22Z"/>
+    <path id="eye-right" fill="#32309a" fill-rule="evenodd" d="M855.28 149.22A20.63 20.63 0 1 1 896.53 149.22A20.63 20.63 0 1 1 855.28 149.22Z"/>
+  </g>
+</svg>

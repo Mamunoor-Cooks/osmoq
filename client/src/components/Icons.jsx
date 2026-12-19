@@ -3,16 +3,13 @@ const files = {
   temple: 'classical_building', city: 'cityscape', car: 'automobile', plane: 'airplane', heart: 'red_heart',
   puzzle: 'puzzle_piece', dice: 'game_die', bulb: 'light_bulb', palette: 'artist_palette',
 };
-export const Art = ({ file, className = '' }) => <img src={`/art/${file}.png`} alt="" width="256" height="256" draggable="false" className={className} />;
+export const Art = ({ file, className = '' }) => <img src={`${import.meta.env.BASE_URL}art/${file}.png`} alt="" width="256" height="256" draggable="false" className={className} />;
 export const Icon = ({ name }) => <Art file={files[name] ?? name} className="icon" />;
 
 // A wavy top edge, painted in the colour of the section it belongs to.
 export const Wave = ({ flip }) => (
   <svg className={`wave-top ${flip ? 'flip' : ''}`} viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C240 0 480-6 760 34s480 60 680 22v35H0z" fill="currentColor" /></svg>
 );
-
-// A prop that floats over the edge between two sections.
-export const Prop = ({ name, at }) => <div className={`prop ${at}`} aria-hidden="true"><Icon name={name} /></div>;
 
 // Each answer colour also has its own shape, so colour is never the only cue.
 const marks = [
@@ -29,4 +26,9 @@ export const Logo = () => (
     <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M42 42l13 13" stroke="#d93a2b" strokeWidth="12" strokeLinecap="round"/><circle cx="28" cy="28" r="20" fill="#5573cf" stroke="currentColor" strokeWidth="9"/><circle cx="22" cy="27" r="4" fill="currentColor"/><circle cx="35" cy="27" r="4" fill="currentColor"/></svg>
     <span className="sr">q</span>
   </span>
+);
+
+// The dripping edge under the header.
+export const Drip = () => (
+  <svg className="drip" viewBox="0 0 1440 90" preserveAspectRatio="xMinYMin slice" aria-hidden="true"><path d="M0 0H1440V24C1400 14 1395 30 1385 44C1370 62 1345 62 1330 44C1315 22 1270 14 1200 22C1110 32 1030 22 975 24C955 26 955 36 954 50a18 18 0 0 1-36 0C917 34 912 22 880 20C760 10 640 6 480 18C452 20 444 30 444 46V52a20 20 0 0 1-40 0V48C404 34 392 34 384 34C368 34 362 20 346 20C330 20 326 30 326 44V66a20 20 0 0 1-40 0V46C286 24 270 22 240 20C150 14 90 8 0 26Z" fill="currentColor"/></svg>
 );
