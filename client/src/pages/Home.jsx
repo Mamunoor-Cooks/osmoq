@@ -1,3 +1,4 @@
+import CodeForm from '../components/CodeForm.jsx';
 import Hero from '../components/Hero.jsx';
 import { Art } from '../components/Icons.jsx';
 import SiteHeader from '../components/SiteHeader.jsx';
@@ -16,7 +17,13 @@ export default function Home() {
     <div className="sub page home">
       <SiteHeader />
       <main>
-        <Hero />
+        <Hero>
+          <div className="row">
+            <a className="btn paper" href="#/play">Start your first quiz</a>
+            <a className="btn line" href="#/login">I&apos;m a teacher</a>
+          </div>
+          <CodeForm id="hero-code" />
+        </Hero>
         <div className="wrap previews">
           <h2>Where do you want to go?</h2>
           <div className="preview-grid">

@@ -99,7 +99,7 @@ button.tile:enabled:hover { filter: brightness(1.120); }
 
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
 .steps li { display: grid; justify-items: center; align-content: start; gap: 10px; padding: 32px 28px; border-radius: 24px; background: #fff; color: #23222f; text-align: center; box-shadow: 0 10px 24px #1b1a6033; }
-.steps h2 { font-size: 27px; color: var(--ink); }
+.steps h3 { font-size: 27px; color: var(--ink); }
 .steps .icon { width: 120px; }
 
 .designer { display: grid; grid-template-columns: 220px 1fr; border-radius: 28px; overflow: hidden; background: #fff; box-shadow: 0 12px 30px #1b1a602e; }

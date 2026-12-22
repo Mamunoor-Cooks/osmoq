@@ -1,18 +1,13 @@
-import CodeForm from './CodeForm.jsx';
 import { Art, Wave } from './Icons.jsx';
 
-export default function Hero() {
+export default function Hero({ children }) {
   return (
     <section className="hero">
       <div className="wrap hero-in">
         <div className="hero-text">
           <h1>Curiosity is your greatest superpower</h1>
           <p>Want to turn everyday questions into a memorable adventure? Play quizzes, Olympiads and discovery, all in one place.</p>
-          <div className="row">
-            <a className="btn paper" href="#/play">Start your first quiz</a>
-            <a className="btn line" href="#/login">I&apos;m a teacher</a>
-          </div>
-          <CodeForm id="hero-code" />
+          {children}
         </div>
         <div className="cluster" aria-hidden="true">
           <Art file="cloud" className="a-cloud1" /><Art file="cloud" className="a-cloud2" />

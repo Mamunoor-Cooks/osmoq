@@ -32,3 +32,10 @@ export const Logo = () => (
 export const Drip = () => (
   <svg className="drip" viewBox="0 0 1440 90" preserveAspectRatio="xMinYMin slice" aria-hidden="true"><path d="M0 0H1440V24C1400 14 1395 30 1385 44C1370 62 1345 62 1330 44C1315 22 1270 14 1200 22C1110 32 1030 22 975 24C955 26 955 36 954 50a18 18 0 0 1-36 0C917 34 912 22 880 20C760 10 640 6 480 18C452 20 444 30 444 46V52a20 20 0 0 1-40 0V48C404 34 392 34 384 34C368 34 362 20 346 20C330 20 326 30 326 44V66a20 20 0 0 1-40 0V46C286 24 270 22 240 20C150 14 90 8 0 26Z" fill="currentColor"/></svg>
 );
+
+const networks = {
+  Facebook: <path d="M14 8.500V6.700c0-.900.600-1.200 1.200-1.200H17V2.200h-2.700c-3 0-4.300 1.900-4.300 4.300v2H7.500V12H10v9.800h4V12h2.700l.500-3.500z" fill="currentColor" />,
+  Instagram: <><rect x="3" y="3" width="18" height="18" rx="5.500" fill="none" stroke="currentColor" strokeWidth="2.200" /><circle cx="12" cy="12" r="4.200" fill="none" stroke="currentColor" strokeWidth="2.200" /><circle cx="17.200" cy="6.800" r="1.400" fill="currentColor" /></>,
+  YouTube: <path fillRule="evenodd" d="M5 4.800h14a3.500 3.500 0 0 1 3.500 3.500v7.400a3.500 3.500 0 0 1-3.500 3.500H5a3.500 3.500 0 0 1-3.500-3.500V8.300A3.500 3.500 0 0 1 5 4.800zM10 8.500v7l6-3.500z" fill="currentColor" />,
+};
+export const Social = ({ name }) => <svg viewBox="0 0 24 24" aria-hidden="true">{networks[name]}</svg>;
