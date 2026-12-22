@@ -14,7 +14,7 @@ function Header() {
         <a href="#home" aria-label="Osmoq home"><Logo /></a>
         <button className="menu" aria-expanded={open === 'menu'} aria-controls="site-menu" onClick={() => toggle('menu')}>{open === 'menu' ? 'Close' : 'Menu'}</button>
         <nav id="site-menu" aria-label="Main" className={open === 'menu' ? 'open' : ''} onClick={() => setOpen('')}>
-          <a href="#home">Home</a><a href="#about">About</a><a href="#contact">Contact</a>
+          <a href="#home">Home</a><a href="#about">About</a>
         </nav>
         <div className="language">
           <button aria-label="Choose language" aria-expanded={open === 'language'} aria-controls="language-list" onClick={() => toggle('language')}>
@@ -39,11 +39,10 @@ function Footer() {
           <ul className="social">{Object.entries(SOCIAL).map(([name, url]) => <li key={name}>{url ? <a href={url} target="_blank" rel="noreferrer" aria-label={`Osmoq on ${name}`}><Social name={name} /></a> : <span><Social name={name} /><span className="sr">{name}, coming soon</span></span>}</li>)}</ul>
           <p>© {new Date().getFullYear()} Osmoq. All rights reserved.</p>
         </div>
-        <address>
-          <h2>Contact</h2>
-          {CONTACT.address && <p>Address: {CONTACT.address}</p>}
-          {CONTACT.phone && <p>Phone: <a href={phoneLink(CONTACT.phone)}>{CONTACT.phone}</a></p>}
-          {CONTACT.email && <p>Email: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></p>}
+        <address aria-label="Contact">
+          {CONTACT.address && <p>{CONTACT.address}</p>}
+          {CONTACT.phone && <p><a href={phoneLink(CONTACT.phone)}>{CONTACT.phone}</a></p>}
+          {CONTACT.email && <p><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></p>}
           {!Object.values(CONTACT).some(Boolean) && <p>Contact details coming soon.</p>}
         </address>
       </div>
