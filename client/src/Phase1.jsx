@@ -41,9 +41,9 @@ function Footer() {
         </div>
         <address>
           <h2>Contact</h2>
-          {CONTACT.email && <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>}
-          {CONTACT.phone && <a href={phoneLink(CONTACT.phone)}>{CONTACT.phone}</a>}
-          {CONTACT.address && <p>{CONTACT.address}</p>}
+          {CONTACT.address && <p>Address: {CONTACT.address}</p>}
+          {CONTACT.phone && <p>Phone: <a href={phoneLink(CONTACT.phone)}>{CONTACT.phone}</a></p>}
+          {CONTACT.email && <p>Email: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></p>}
           {!Object.values(CONTACT).some(Boolean) && <p>Contact details coming soon.</p>}
         </address>
       </div>

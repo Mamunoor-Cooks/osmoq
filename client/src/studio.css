@@ -141,7 +141,7 @@ select { font: inherit; }
 .language li button { min-width: 140px; min-height: 44px; padding-inline: 14px; border-radius: 8px; background: none; color: var(--ink); text-align: left; font-weight: 600; } .language li [aria-pressed=true] { background: #e6e8fa; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 36px 64px; padding-block: 28px; } .foot > div { display: grid; justify-items: start; gap: 18px; }
 .social { display: flex; gap: 12px; margin: 0; padding: 0; list-style: none; } .social li > * { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: #4744b5; } .social a:hover { background: var(--sky); } .social svg { width: 24px; }
-address { display: grid; align-content: start; gap: 6px; font-style: normal; overflow-wrap: anywhere; } address h2 { font-size: 27px; } address a { display: flex; align-items: center; min-height: 44px; }
+address { display: grid; align-content: start; gap: 6px; font-style: normal; overflow-wrap: anywhere; } address h2 { font-size: 27px; } address a { display: inline-block; padding-block: 9px; }
 @media (min-width: 521px) {
   .site.one .menu { display: none; } .site.one .nav { gap: 24px; } .site.one nav { display: flex; } .site.one nav a { padding-block: 10px; font-size: 21px; }
 }
